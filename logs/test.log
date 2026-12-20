@@ -1,0 +1,78 @@
+2026-12-20 09:42:36.324 [TestNG-tests-2] INFO  dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 09:44:32.062 [TestNG-tests-2] INFO  dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 09:45:28.256 [TestNG-tests-2] WARN  dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 09:45:47.788 [TestNG-tests-2] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:02:07.779 [Test worker] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:02:12.046 [Test worker] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:02:16.212 [Test worker] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:03:29.725 [Test worker] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:03:34.763 [Test worker] ERROR dibimbing.core.TestListener - Test failed: testLogin1
+2026-12-20 10:03:34.894 [Test worker] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:03:39.958 [Test worker] ERROR dibimbing.core.TestListener - Test failed: testLogin4
+2026-12-20 10:03:40.058 [Test worker] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:03:45.089 [Test worker] ERROR dibimbing.core.TestListener - Test failed: testLogin5
+2026-12-20 10:27:42.621 [Test worker] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:27:47.641 [Test worker] ERROR dibimbing.core.TestListener - Test failed: testLogin1
+2026-12-20 10:27:47.777 [Test worker] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:27:52.821 [Test worker] ERROR dibimbing.core.TestListener - Test failed: testLogin4
+2026-12-20 10:27:52.919 [Test worker] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:27:57.951 [Test worker] ERROR dibimbing.core.TestListener - Test failed: testLogin5
+2026-12-20 10:29:25.525 [Test worker] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:29:29.889 [Test worker] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:29:34.068 [Test worker] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:50:25.494 [Test worker] INFO  dibimbing.core.ConfigReader - Loading properties from: /Users/dika/Documents/me/learn/testng-seleniumsrc/test/resources/config/staging.properties
+2026-12-20 10:51:11.456 [Test worker] INFO  dibimbing.core.ConfigReader - Loading properties from: /Users/dika/Documents/me/learn/testng-selenium/src/test/resources/config/staging.properties
+2026-12-20 10:51:11.457 [Test worker] INFO  dibimbing.core.ConfigReader - Loaded properties from: /Users/dika/Documents/me/learn/testng-selenium/src/test/resources/config/staging.properties
+2026-12-20 10:51:11.457 [Test worker] INFO  dibimbing.core.BaseTest - Loaded config for env: staging
+2026-12-20 10:51:14.640 [Test worker] ERROR dibimbing.core.TestListener - Test failed: testLogin1
+2026-12-20 10:51:16.959 [Test worker] ERROR dibimbing.core.TestListener - Test failed: testLogin4
+2026-12-20 10:51:18.743 [Test worker] ERROR dibimbing.core.TestListener - Test failed: testLogin5
+2026-12-20 10:53:13.674 [Test worker] INFO  dibimbing.core.ConfigReader - Loading properties from: /Users/dika/Documents/me/learn/testng-selenium/src/test/resources/config/production.properties
+2026-12-20 10:53:13.675 [Test worker] INFO  dibimbing.core.ConfigReader - Loaded properties from: /Users/dika/Documents/me/learn/testng-selenium/src/test/resources/config/production.properties
+2026-12-20 10:53:13.675 [Test worker] INFO  dibimbing.core.BaseTest - Loaded config for env: production
+2026-12-20 10:53:15.762 [Test worker] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:53:20.003 [Test worker] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:53:24.169 [Test worker] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:55:38.000 [Test worker] INFO  dibimbing.core.ConfigReader - Loading properties from: /Users/dika/Documents/me/learn/testng-selenium/src/test/resources/config/production.properties
+2026-12-20 10:55:38.001 [Test worker] INFO  dibimbing.core.ConfigReader - Loaded properties from: /Users/dika/Documents/me/learn/testng-selenium/src/test/resources/config/production.properties
+2026-12-20 10:55:38.001 [Test worker] INFO  dibimbing.core.BaseTest - Loaded config for env: production
+2026-12-20 10:55:40.290 [Test worker] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:55:44.559 [Test worker] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:55:48.732 [Test worker] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:56:25.294 [Test worker] INFO  dibimbing.core.ConfigReader - Loading properties from: /Users/dika/Documents/me/learn/testng-selenium/src/test/resources/config/production.properties
+2026-12-20 10:56:25.295 [Test worker] INFO  dibimbing.core.ConfigReader - Loaded properties from: /Users/dika/Documents/me/learn/testng-selenium/src/test/resources/config/production.properties
+2026-12-20 10:56:25.295 [Test worker] INFO  dibimbing.core.BaseTest - Loaded config for env: production
+2026-12-20 10:56:27.735 [TestNG-tests-1] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:56:31.890 [TestNG-tests-2] ERROR dibimbing.pages.LoginPage - Login test using username: salah
+2026-12-20 10:56:31.950 [TestNG-tests-1] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:56:36.044 [TestNG-tests-1] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:56:40.132 [TestNG-tests-1] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:56:41.414 [TestNG-tests-2] ERROR dibimbing.pages.LoginPage - Login test using username: salah
+2026-12-20 10:56:44.240 [TestNG-tests-1] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user
+2026-12-20 10:56:45.602 [TestNG-tests-2] ERROR dibimbing.pages.LoginPage - Login test using username: salah1
+2026-12-20 10:56:49.781 [TestNG-tests-2] ERROR dibimbing.pages.LoginPage - Login test using username: salah2
+2026-12-20 10:56:53.915 [TestNG-tests-2] ERROR dibimbing.pages.LoginPage - Login test using username: salah3
+2026-12-20 10:56:58.062 [TestNG-tests-2] ERROR dibimbing.pages.LoginPage - Login test using username: salah4
+2026-12-20 10:57:02.367 [TestNG-tests-2] ERROR dibimbing.pages.LoginPage - Login test using username: data1
+2026-12-20 10:57:06.514 [TestNG-tests-2] ERROR dibimbing.pages.LoginPage - Login test using username: data2
+2026-12-20 10:57:10.655 [TestNG-tests-2] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user_____
+2026-12-20 10:57:34.829 [Test worker] INFO  dibimbing.core.ConfigReader - Loading properties from: /Users/dika/Documents/me/learn/testng-selenium/src/test/resources/config/production.properties
+2026-12-20 10:57:34.830 [Test worker] INFO  dibimbing.core.ConfigReader - Loaded properties from: /Users/dika/Documents/me/learn/testng-selenium/src/test/resources/config/production.properties
+2026-12-20 10:57:34.830 [Test worker] INFO  dibimbing.core.BaseTest - Loaded config for env: production
+2026-12-20 10:57:37.519 [TestNG-tests-1] ERROR dibimbing.pages.LoginPage - Login test using username: salah
+2026-12-20 10:57:47.029 [TestNG-tests-1] ERROR dibimbing.pages.LoginPage - Login test using username: salah
+2026-12-20 10:57:51.188 [TestNG-tests-1] ERROR dibimbing.pages.LoginPage - Login test using username: salah1
+2026-12-20 10:57:55.337 [TestNG-tests-1] ERROR dibimbing.pages.LoginPage - Login test using username: salah2
+2026-12-20 10:57:59.491 [TestNG-tests-1] ERROR dibimbing.pages.LoginPage - Login test using username: salah3
+2026-12-20 10:58:03.657 [TestNG-tests-1] ERROR dibimbing.pages.LoginPage - Login test using username: salah4
+2026-12-20 10:58:08.011 [TestNG-tests-1] ERROR dibimbing.pages.LoginPage - Login test using username: data1
+2026-12-20 10:58:12.158 [TestNG-tests-1] ERROR dibimbing.pages.LoginPage - Login test using username: data2
+2026-12-20 10:58:16.290 [TestNG-tests-1] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user_____
+2026-12-20 10:58:27.216 [Test worker] INFO  dibimbing.core.ConfigReader - Loading properties from: /Users/dika/Documents/me/learn/testng-selenium/src/test/resources/config/production.properties
+2026-12-20 10:58:27.217 [Test worker] INFO  dibimbing.core.ConfigReader - Loaded properties from: /Users/dika/Documents/me/learn/testng-selenium/src/test/resources/config/production.properties
+2026-12-20 10:58:27.217 [Test worker] INFO  dibimbing.core.BaseTest - Loaded config for env: production
+2026-12-20 10:58:30.223 [TestNG-tests-1] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user_____
+2026-12-20 10:58:44.121 [Test worker] INFO  dibimbing.core.ConfigReader - Loading properties from: /Users/dika/Documents/me/learn/testng-selenium/src/test/resources/config/production.properties
+2026-12-20 10:58:44.122 [Test worker] INFO  dibimbing.core.ConfigReader - Loaded properties from: /Users/dika/Documents/me/learn/testng-selenium/src/test/resources/config/production.properties
+2026-12-20 10:58:44.122 [Test worker] INFO  dibimbing.core.BaseTest - Loaded config for env: production
+2026-12-20 10:58:46.890 [TestNG-tests-1] ERROR dibimbing.pages.LoginPage - Login test using username: standard_user

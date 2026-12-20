@@ -1,5 +1,8 @@
 package dibimbing.pages;
 
+import dibimbing.core.BaseTest;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 import org.assertj.core.api.Assertions;
 import org.assertj.core.api.SoftAssertions;
 import org.openqa.selenium.WebDriver;
@@ -7,7 +10,7 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 
 public class LoginPage extends BasePage {
-    private static final String URL = "https://www.saucedemo.com";
+    private static final Logger log = LogManager.getLogger(LoginPage.class);
 
     @FindBy(id = "user-name")
     private WebElement usernameInput;
@@ -32,16 +35,17 @@ public class LoginPage extends BasePage {
     }
 
     public void navigateToHomePage() {
-        driver.get(URL);
+        driver.get(BaseTest.getConfig("test.url")); // -> https://www.saucedemo.com
     }
 
     public void login(String username, String password) {
+        log.error("Login test using username: {}", username); // --> Login test using username: test_user
         usernameInput.sendKeys(username);
 
-        wait(2000);
+        wait(2000); // only for demo don't use on your real project!!
         passwordInput.sendKeys(password);
 
-        wait(2000);
+        wait(2000); // only for demo don't use on your real project!!
         loginButton.click();
     }
 

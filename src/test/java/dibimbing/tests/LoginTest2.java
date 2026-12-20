@@ -14,7 +14,7 @@ public class LoginTest2 extends BaseTest {
     public void testLogin() {
         LoginPage loginPage = new LoginPage(DriverManager.getDriver());
         loginPage.navigateToHomePage();
-        loginPage.login("standard_user", "secret_sauce");
+        loginPage.login(getConfig("test.username"), getConfig("test.password")); // Output log: Login test using username: standard_user
     }
 
     @Test
@@ -23,7 +23,6 @@ public class LoginTest2 extends BaseTest {
         loginPage.navigateToHomePage();
         loginPage.login("salah", "salah");
         loginPage.softAssertFailedLoginAlert();
-//        loginPage.assertFailedLoginAlert();
     }
 
     @Test
